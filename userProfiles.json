@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "alice.johnson@example.com",
+      "dateOfBirth": "1995-04-12",
+      "address": {
+        "street": "123 Maple Street",
+        "city": "Seattle",
+        "state": "WA",
+        "zipCode": "98101"
+      },
+      "preferences": {
+        "theme": "light",
+        "language": "English",
+        "notifications": true,
+        "subscription": true
+      }
+    },
+    {
+      "firstName": "Brian",
+      "lastName": "Lee",
+      "email": "brian.lee@example.com",
+      "dateOfBirth": "1992-09-25",
+      "address": {
+        "street": "456 Oak Avenue",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zipCode": "90001"
+      },
+      "preferences": {
+        "theme": "dark",
+        "language": "Spanish",
+        "notifications": false,
+        "subscription": false
+      }
+    },
+    {
+      "firstName": "Chloe",
+      "lastName": "Martinez",
+      "email": "chloe.martinez@example.com",
+      "dateOfBirth": "1988-11-03",
+      "address": {
+        "street": "789 Pine Road",
+        "city": "Chicago",
+        "state": "IL",
+        "zipCode": "60605"
+      },
+      "preferences": {
+        "theme": "dark",
+        "language": "French",
+        "notifications": true,
+        "subscription": true
+      }
+    }
+  ]
+}
